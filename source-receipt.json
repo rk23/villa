@@ -1,0 +1,123 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/volumes/20260310173927-45.532um-11.0m-110keV-masked.zarr",
+  "actual_level_0_chunk_box_zyx": [
+    [
+      7,
+      9
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      12
+    ]
+  ],
+  "bounds_zyx_half_open": [
+    [
+      896,
+      1152
+    ],
+    [
+      1280,
+      1536
+    ],
+    [
+      1280,
+      1536
+    ]
+  ],
+  "retrieved": [
+    {
+      "key": ".zgroup",
+      "bytes": 24,
+      "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+    },
+    {
+      "key": ".zattrs",
+      "bytes": 3018,
+      "sha256": "97e968dbbf11cc856dc57648aaaa9e6cade5e6575472dcfdeac7cfa50f546dd9"
+    },
+    {
+      "key": "metadata.json",
+      "bytes": 8076,
+      "sha256": "3ff6342a4264e463b4b36e26b297c8ccf645f896f93663822c882c4d56526d94"
+    },
+    {
+      "key": "0/.zarray",
+      "bytes": 238,
+      "sha256": "b3ec628915599e8c6d41ad7182b10d6806c6f66d8ffbfba18ac93640989563bc"
+    },
+    {
+      "key": "0/.zattrs",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "key": "1/.zarray",
+      "bytes": 284,
+      "sha256": "5cf638d7dd5c9e013f4ed76d3122889cc2e12b436ffd6e187019579aff65f32f"
+    },
+    {
+      "key": "2/.zarray",
+      "bytes": 282,
+      "sha256": "084d93bc4fa81fee0ceaa6edcb599d40c8831aea53b57a2f9be71d478902ba69"
+    },
+    {
+      "key": "3/.zarray",
+      "bytes": 281,
+      "sha256": "dc939388d57b10e6d87b771bbcb3bbb9a916b892af4d96ab90b2599625bc5ab3"
+    },
+    {
+      "key": "4/.zarray",
+      "bytes": 281,
+      "sha256": "beb43ce8e2cf8462d30cfee7293f0106404c2197f4d053306eaa3f2ed92de44f"
+    },
+    {
+      "key": "5/.zarray",
+      "bytes": 279,
+      "sha256": "a0b26f9fcb846f269a813d1184737876c05ede4c8f92de7060b10f0b0fd2f2b6"
+    },
+    {
+      "key": "0/7/10/10",
+      "bytes": 2097152,
+      "sha256": "15e742c1e712499b6b5a9b4019e8c28afed49dd9a611985b9ce433fd05ba42e4"
+    },
+    {
+      "key": "0/7/10/11",
+      "bytes": 2097152,
+      "sha256": "b0ec94d80c1ae9b50b33588e7e3324ee28a8e63c5b6e4459a29eb788a9a50f0d"
+    },
+    {
+      "key": "0/7/11/10",
+      "bytes": 2097152,
+      "sha256": "41224a843f1b9372f104dc417799778275ce69a97f83e297de6d402ef138893d"
+    },
+    {
+      "key": "0/7/11/11",
+      "bytes": 2097152,
+      "sha256": "76e6b520bc3fe8ff879f4ab0248988eab3710a86abf052244bf4ed59fbfbb1bf"
+    },
+    {
+      "key": "0/8/10/10",
+      "bytes": 2097152,
+      "sha256": "ab37ad6c5b26a3c0e1f8f510c1fe4eafca7066923a571fe775575c801c1eee09"
+    },
+    {
+      "key": "0/8/10/11",
+      "bytes": 2097152,
+      "sha256": "6dcbad81b405f26bf2be4e27d5b9a489527550220cb01cb45b982e9de63a567a"
+    },
+    {
+      "key": "0/8/11/10",
+      "bytes": 2097152,
+      "sha256": "2e9c07e3b68c72d7da4929e9b4833cf0b5477bda59eb16ad4861aebb1423bbd5"
+    },
+    {
+      "key": "0/8/11/11",
+      "bytes": 2097152,
+      "sha256": "6f5ff46bf719798fb603c7d4c84b024538a8e5d295bc39a4c700884f68234ecb"
+    }
+  ]
+}

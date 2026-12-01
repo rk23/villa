@@ -1,0 +1,10 @@
+PHercParis4 public CT   45.532 µm/voxel
+Level-0 seed XYZ (1408, 1408, 1024)   CT intensity 121
+Same CT-derived normal field in both binaries   Weight 4.0
+
+Native run              Vertices  Triangles   Median angle   Area cm²
+Upstream + CT field           64         98         37.51°     0.4088
+Patched + CT field            64         98         10.33°     0.3943
+
+Upstream field on/off     XYZ identical, generations identical
+Upstream vs patched       XYZ different, generations identical
