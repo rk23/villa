@@ -100,6 +100,9 @@ used to return a genuinely degenerate (e.g. 15×50px) but "successful" PNG,
 which cost real debugging time before anyone noticed. If you hit this, switch
 to the right tab/workspace (or activate that pane) before capturing.
 
+To check whether a grown surface still follows the sheet at a marked point,
+see [Review a grow against the CT](references/review-a-grow.md).
+
 ## 9. Seeding batch runs (`vc3d_seeding_run`/`_expand`) need a writable surface store and a local `seed.json` — even on a remote volume
 
 `seeding.run`/`seeding.expand` spawn `vc_grow_seg_from_seed` once per source
