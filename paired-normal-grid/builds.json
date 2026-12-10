@@ -1,0 +1,20 @@
+{
+  "stock": {
+    "revision": "514d256b8c73e4bf6f6ac8037245ec8237ae6d71",
+    "platform": "macOS arm64",
+    "sha256": {
+      "vc_grow_seg_from_seed": "890bced6381cfc2297efbd68dbfe91ed530eeba0f233f8b0e5faac01324eda51",
+      "libvc_tracer.dylib": "1186cf99e00fbd333bde23116b9766efd2524827203940189e299c569423ab79",
+      "libvc_core.dylib": "571b06fc53b6ef7231524927082d4861d7efca948c8644780ba87684d4a609b5"
+    }
+  },
+  "pr": {
+    "revision": "f1c54e954dace134cb82429546df8ea66b22568c",
+    "platform": "macOS arm64",
+    "sha256": {
+      "vc_grow_seg_from_seed": "4d6ac67b615f5c2ca17a0962cd242c11958d1ced8605a8ad1c8163e0ed347065",
+      "libvc_tracer.dylib": "c52a9de8a8d01e337c1efc0c02f91ebbaac5ec0d8db1abba900d128a582d53ba",
+      "libvc_core.dylib": "6c3c177e8e2327ec5b84664ef00503c258fd3347e9dc4f5b8d44ebd729c23196"
+    }
+  }
+}

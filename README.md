@@ -1,5 +1,7 @@
 # Reproduce the GrowPatch direction-field comparison
 
+For the comparison using the same published normal grid in both builds, see the [matched Paris 4 CT views and configurations](paired-normal-grid/).
+
 This example runs the public PHercParis4 seed against the stock and patched native Villa grower. The measured median angle between the mesh triangles and the specified direction changes from 37.51° to 10.33°. An identical run with the field omitted checks the default behavior. [Villa PR #2827](https://github.com/ScrollPrize/villa/pull/2827)
 
 ![Native comparison output](public-native-terminal.png)

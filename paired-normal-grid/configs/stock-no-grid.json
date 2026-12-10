@@ -1,0 +1,13 @@
+{
+  "mode": "seed",
+  "cache_size": 96000000,
+  "generations": 5,
+  "thread_limit": 1,
+  "min_area_cm": 0,
+  "step_size": 20,
+  "seed_anchor_xyz": [
+    13044,
+    9892,
+    37949
+  ]
+}

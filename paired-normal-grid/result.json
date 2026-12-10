@@ -1,0 +1,111 @@
+{
+  "arms": {
+    "stock-no-grid": {
+      "valid_vertices": 64,
+      "valid_triangles": 98,
+      "max_generation": 4,
+      "median_unsigned_normal_angle_deg": 75.71155099917172,
+      "min_margin_to_staged_ct_vx": 56.0537109375,
+      "xyz_min": [
+        12984.0537109375,
+        9831.93359375,
+        37931.296875
+      ],
+      "xyz_max": [
+        13123.7177734375,
+        9972.1318359375,
+        37962.53515625
+      ],
+      "decoded_xyz_sha256": "22b86e77ea4ce6654f897c34ac780e3ef2d0a1cd3c875bfb743561ef00b09aa4",
+      "decoded_generations_sha256": "620a7b313e84ac11806aaa90ce13252b1117983038b8ca4d997742f356f1862a",
+      "area_vx2": 19717.877353
+    },
+    "stock-grid": {
+      "valid_vertices": 64,
+      "valid_triangles": 98,
+      "max_generation": 4,
+      "median_unsigned_normal_angle_deg": 10.865019767075449,
+      "min_margin_to_staged_ct_vx": 49.412109375,
+      "xyz_min": [
+        12977.412109375,
+        9824.0068359375,
+        37837.91015625
+      ],
+      "xyz_max": [
+        13116.462890625,
+        9965.1083984375,
+        38033.640625
+      ],
+      "decoded_xyz_sha256": "685268debd2c72d2ab88ab5bb7fa3aaa7c37b86fbbe6dc28f7ad3eff85df5fd8",
+      "decoded_generations_sha256": "620a7b313e84ac11806aaa90ce13252b1117983038b8ca4d997742f356f1862a",
+      "area_vx2": 19668.015075
+    },
+    "pr-grid": {
+      "valid_vertices": 64,
+      "valid_triangles": 98,
+      "max_generation": 4,
+      "median_unsigned_normal_angle_deg": 10.865019767075449,
+      "min_margin_to_staged_ct_vx": 49.412109375,
+      "xyz_min": [
+        12977.412109375,
+        9824.0068359375,
+        37837.91015625
+      ],
+      "xyz_max": [
+        13116.462890625,
+        9965.1083984375,
+        38033.640625
+      ],
+      "decoded_xyz_sha256": "685268debd2c72d2ab88ab5bb7fa3aaa7c37b86fbbe6dc28f7ad3eff85df5fd8",
+      "decoded_generations_sha256": "620a7b313e84ac11806aaa90ce13252b1117983038b8ca4d997742f356f1862a",
+      "area_vx2": 19668.015075
+    },
+    "pr-grid-direction": {
+      "valid_vertices": 64,
+      "valid_triangles": 98,
+      "max_generation": 4,
+      "median_unsigned_normal_angle_deg": 7.998756280258879,
+      "min_margin_to_staged_ct_vx": 65.0556640625,
+      "xyz_min": [
+        12993.0556640625,
+        9838.298828125,
+        37840.4609375
+      ],
+      "xyz_max": [
+        13098.8115234375,
+        9956.634765625,
+        38036.5
+      ],
+      "decoded_xyz_sha256": "ddf976f9e08593f676131329c2bfe750f18eb902c52bace0d8cd9945fd7b5515",
+      "decoded_generations_sha256": "620a7b313e84ac11806aaa90ce13252b1117983038b8ca4d997742f356f1862a",
+      "area_vx2": 20058.271902
+    }
+  },
+  "grid_activity": {
+    "reference": "stock-no-grid",
+    "test": "stock-grid",
+    "xyz_identical": false,
+    "generations_identical": true,
+    "common_seed_relative_uv_vertices": 64,
+    "median_displacement_vx": 45.324127197265625,
+    "max_displacement_vx": 148.7458038330078
+  },
+  "no_direction_control": {
+    "reference": "stock-grid",
+    "test": "pr-grid",
+    "xyz_identical": true,
+    "generations_identical": true,
+    "common_seed_relative_uv_vertices": 64,
+    "median_displacement_vx": 0.0,
+    "max_displacement_vx": 0.0
+  },
+  "additional_direction": {
+    "reference": "stock-grid",
+    "test": "pr-grid-direction",
+    "xyz_identical": false,
+    "generations_identical": true,
+    "common_seed_relative_uv_vertices": 64,
+    "median_displacement_vx": 7.02647590637207,
+    "max_displacement_vx": 86.48661041259766
+  }
+}

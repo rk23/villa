@@ -1,0 +1,120 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.amazonaws.com/metadata.min.json",
+  "catalog_object_sha256": "d1338605f77433026fc97857de4f18ed691d962791ddebcc29b79291a9bd09df",
+  "volumes": {
+    "20260310173927": {
+      "properties": {
+        "license": {
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        "pixel_size_um": 45.532,
+        "energy_keV": 110.0
+      },
+      "scan_id": "20260310160232",
+      "resources": [
+        {
+          "type": "ome-zarr",
+          "origins": [
+            {
+              "path": "PHercParis4/volumes/20260310173927-45.532um-11.0m-110keV-masked.zarr/",
+              "access_roots": [
+                {
+                  "url": "s3://vesuvius-challenge-open-data"
+                }
+              ]
+            },
+            {
+              "path": "samples/PHercParis4/volumes/20260310173927-45.532um-11.0m-110keV-masked.zarr/",
+              "access_roots": [
+                {
+                  "url": "https://data.aws.ash2txt.org"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "20260411134726": {
+      "properties": {
+        "license": {
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        "pixel_size_um": 2.4,
+        "energy_keV": 78.0
+      },
+      "scan_id": "20260311024914",
+      "resources": [
+        {
+          "type": "ome-zarr",
+          "origins": [
+            {
+              "path": "PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/",
+              "access_roots": [
+                {
+                  "url": "s3://vesuvius-challenge-open-data"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "surface-prediction-zarr",
+          "origins": [
+            {
+              "path": "PHercParis4/representations/predictions/surfaces/20260411134726-surface-20260413222639-surface-m7-L2-th0.2.zarr/",
+              "access_roots": [
+                {
+                  "url": "s3://vesuvius-challenge-open-data"
+                }
+              ]
+            }
+          ],
+          "parameters": {
+            "model_id": "20260413222639",
+            "level": 2,
+            "threshold_value": 0.2
+          }
+        },
+        {
+          "type": "surface-prediction-zarr",
+          "origins": [
+            {
+              "path": "PHercParis4/representations/predictions/surfaces/20260411134726-surface-20260413141734-surface-recto-2um-ps256-L0-th0.45.zarr/",
+              "access_roots": [
+                {
+                  "url": "s3://vesuvius-challenge-open-data"
+                }
+              ]
+            }
+          ],
+          "parameters": {
+            "model_id": "20260413141734",
+            "level": 0,
+            "threshold_value": 0.45
+          }
+        },
+        {
+          "type": "normal-grids",
+          "origins": [
+            {
+              "path": "PHercParis4/representations/predictions/surfaces/20260411134726-surface-20260413141734-surface-recto-2um-ps256-L0-th0.45.normal-grids/",
+              "access_roots": [
+                {
+                  "url": "s3://vesuvius-challenge-open-data"
+                }
+              ]
+            }
+          ],
+          "parameters": {
+            "model_id": "20260413141734",
+            "level": 0,
+            "threshold_value": 0.45
+          }
+        }
+      ]
+    }
+  }
+}

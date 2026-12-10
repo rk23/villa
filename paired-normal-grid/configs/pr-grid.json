@@ -1,0 +1,14 @@
+{
+  "mode": "seed",
+  "cache_size": 96000000,
+  "generations": 5,
+  "thread_limit": 1,
+  "min_area_cm": 0,
+  "step_size": 20,
+  "seed_anchor_xyz": [
+    13044,
+    9892,
+    37949
+  ],
+  "normal_grid_path": "grid-cache/https/vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/representations/predictions/surfaces/20260411134726-surface-20260413141734-surface-recto-2um-ps256-L0-th0.45.normal-grids"
+}
