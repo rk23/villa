@@ -1,0 +1,48 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/representations/predictions/lasagna/20260411134726-lasagna-20260419180421-L2",
+  "lasagna_manifest": "PHercParis4-20260411134726-las-sd2-5b17ff6c.lasagna.json",
+  "normal_stride": 16,
+  "normal_translation_zyx": [
+    0,
+    0,
+    0
+  ],
+  "objects": {
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c.lasagna.json": {
+      "bytes": 866,
+      "sha256": "e18d1074759ef6db32538963ab13b9071dc8af334af7d991bbf77442e58453ff"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_nx.ome.zarr/.zattrs": {
+      "bytes": 1016,
+      "sha256": "ff2fccaa211d006631b07a5f19dae73382e4ac0038f3d025a4c820b64f26eb32"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_ny.ome.zarr/.zattrs": {
+      "bytes": 1016,
+      "sha256": "620223e6a51294bfbfa7dca99477184e4c97a26fe966a66a81c7e86dcda8718d"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_nx.ome.zarr/4/.zarray": {
+      "bytes": 330,
+      "sha256": "394cf22b58e3ce39c9ccfe4d32efd820172fc2e489ee7d74db5d97366b25f10a"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_ny.ome.zarr/4/.zarray": {
+      "bytes": 330,
+      "sha256": "394cf22b58e3ce39c9ccfe4d32efd820172fc2e489ee7d74db5d97366b25f10a"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_nx.ome.zarr/4/36/9/12": {
+      "bytes": 132543,
+      "sha256": "ae8f521ff9d934d70cd3311625668fcdce7d4ebd7fdc6b75c6a397376e17efdb"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_ny.ome.zarr/4/36/9/12": {
+      "bytes": 124361,
+      "sha256": "f685d903ba89a3d9c52aeeccf0e5e33c12470042a1eef5dc6e0491af0f565fb8"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_nx.ome.zarr/4/37/9/12": {
+      "bytes": 138537,
+      "sha256": "2f483e896e66927787b721e2a6f3322528b07141f98290f6cf67d7f745622933"
+    },
+    "PHercParis4-20260411134726-las-sd2-5b17ff6c_ny.ome.zarr/4/37/9/12": {
+      "bytes": 151467,
+      "sha256": "b16abd45762fa9e259ae15258c8eda69ff7612034cea4a7e4055a4c184a1d857"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+zarr dataset size for scale group 0 [75784, 32693, 32693]
+chunk shape shape [128, 128, 128]
+mode: seed
+step size: 20
+min_area_cm: 0
+voxelsize: 2.4
+tgt_overlap_count: 20
+seed location [13044, 9892, 37949] value is 24
+Loaded normal grid level 0 (coordinate_scale=1, output_spiral_step=20)
+GrowPatch loss weights:
+  DIST: 1 STRAIGHT: 0.2 SNAP: 0.1 NORMAL: 10 REFERENCE_RAY: 0 SDIR: 1
+GrowPatch direction fields: 1, direction weight: 1
+empty space tracing
+seed val [13044, 9892, 37949] 24
+search & optimization ...lets go!
+seed_anchor event=before-initial-optimization generation=1 displacement_vox=0 mode=fixed-vertex
+seed_anchor event=after-initial-optimization generation=1 displacement_vox=0 mode=fixed-vertex
+lets start fringe: 4
+gen 2 processing 12 fringe cands (total done 0 fringe: 4)
+cands 12
+seed_anchor event=after-generation generation=2 displacement_vox=0 mode=fixed-vertex
+-> done 12 | fringe 12 | area 0.03 mm^2 (0.000000 m^2) | avg speed 0.00 mm^2/s (0.000330 m^2/day) | current speed 0.00 mm^2/s
+gen 3 processing 20 fringe cands (total done 12 fringe: 12)
+cands 20
+seed_anchor event=after-generation generation=3 displacement_vox=0 mode=fixed-vertex
+-> done 32 | fringe 20 | area 0.07 mm^2 (0.000000 m^2) | avg speed 0.00 mm^2/s (0.000414 m^2/day) | current speed 0.01 mm^2/s
+gen 4 processing 28 fringe cands (total done 32 fringe: 20)
+cands 28
+seed_anchor event=after-generation generation=4 displacement_vox=0 mode=fixed-vertex
+-> done 60 | fringe 28 | area 0.14 mm^2 (0.000000 m^2) | avg speed 0.01 mm^2/s (0.000504 m^2/day) | current speed 0.01 mm^2/s
+generated surface 19418.142366 vx^2 (0.001118 cm^2)
+range-read stats: opens 392, requests 66, bytes 566366, tiles loaded 14 (foreground 0, read-ahead 14), foreground wait 0 s, failures 0, in memory 0, tiles used by queries 581
+saving outputs/pr-grid-lasagna

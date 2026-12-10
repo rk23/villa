@@ -23,6 +23,8 @@ Each row shows one native slice through the seed. The two overlays use identical
 
 [Machine-readable results](result.json) · [Mesh TIFFs](meshes/) · [Native logs](logs/) · [Source revisions and build fingerprints](builds.json)
 
+The requested follow-up also tested the published spatially varying Lasagna normals on the same CT, seed and normal grid. Stock already measured 2.54° to those local normals. Adding them produced 3.71°, and both traces followed a similar visible boundary. [Lasagna configurations, meshes and CT views](lasagna/)
+
 ## Reproduce
 
 Use Python with NumPy, SciPy, Pillow and numcodecs. The figures also use matplotlib, tifffile and zarr. Build `vc_grow_seg_from_seed` at both revisions and set `VILLA_STOCK_BIN` and `VILLA_PR_BIN` to the absolute binary paths. Each executable must load its corresponding tracer library. This replay used macOS arm64, Clang and one OpenMP runtime for both builds. Floating-point outputs may differ between toolchains. [Stock revision](https://github.com/ScrollPrize/villa/tree/514d256b8c73e4bf6f6ac8037245ec8237ae6d71) · [PR revision](https://github.com/rk23/villa/tree/f1c54e954dace134cb82429546df8ea66b22568c)

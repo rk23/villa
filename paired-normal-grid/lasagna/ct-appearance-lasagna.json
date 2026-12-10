@@ -1,0 +1,37 @@
+{
+  "seed_xyz": [
+    13044,
+    9892,
+    37949
+  ],
+  "display_radius_vx": 90,
+  "voxel_size_um": 2.4,
+  "detail_radius_vx": 30,
+  "ct_window_p01_p99_shared": [
+    20.0,
+    151.0
+  ],
+  "ct_crop_min_xyz": [
+    12954,
+    9802,
+    37830
+  ],
+  "ct_crop_exclusive_max_xyz": [
+    13135,
+    9983,
+    38042
+  ],
+  "ct_samples_per_triangle": 1024,
+  "stock_grid": {
+    "triangles": 98,
+    "surface_area_vx2": 19668.004012762365,
+    "area_weighted_mean_ct": 72.65038201148376,
+    "area_weighted_mean_ct_minus_mean_at_plus_minus_2vx": -0.09860847262858012
+  },
+  "pr_grid_and_field": {
+    "triangles": 98,
+    "surface_area_vx2": 19256.98347577281,
+    "area_weighted_mean_ct": 75.69127227979905,
+    "area_weighted_mean_ct_minus_mean_at_plus_minus_2vx": 1.1829147553345905
+  }
+}
